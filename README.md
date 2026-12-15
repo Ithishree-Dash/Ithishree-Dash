@@ -103,12 +103,13 @@
   />
 </p>
 
-<!-- CONTRIBUTION SNAKE -->
+
+<!-- Pacman Contribution Graph -->
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/Ithishree-Dash/Ithishree-Dash/main/github-user-contribution.svg"
+    src="https://raw.githubusercontent.com/Ithishree-Dash/Ithishree-Dash/output/pacman-contribution-graph.svg"
+    alt="Pacman Contribution Graph"
     width="100%"
-    alt="GitHub Contribution Snake"
   />
 </p>
 
