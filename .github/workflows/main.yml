@@ -22,10 +22,11 @@ jobs:
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: Ithishree-Dash
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           games: "galaga"
           hide_month_labels: "false"
 
-      - name: Publish SVGs
+      - name: Publish SVGs to output branch
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
