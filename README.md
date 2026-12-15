@@ -149,11 +149,11 @@
   </a>
   &nbsp;&nbsp;
   <a href="https://itishree-dash-portfolio.vercel.app/">
-    <img
-      src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-00C9A7?style=for-the-badge&logo=googlechrome&logoColor=white"
-      alt="Portfolio Website"
-    />
-  </a>
+  <img
+    src="https://img.shields.io/badge/PORTFOLIO-00C9A7?style=for-the-badge&logo=googlechrome&logoColor=white"
+    alt="Portfolio"
+  />
+</a>
 </p>
 
 ---
