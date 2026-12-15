@@ -105,6 +105,7 @@
 
 
 
+
 <!-- Galaga Contribution Graph -->
 <h2 align="center">🚀 Galaga Contribution Graph</h2>
 
@@ -125,6 +126,7 @@
     />
   </picture>
 </p>
+
 
 ---
 
