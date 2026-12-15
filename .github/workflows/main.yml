@@ -1,5 +1,5 @@
 
-name: Generate Arcade Contribution Graphs
+name: generate arcade contribution graphs
 
 on:
   schedule:
@@ -21,7 +21,8 @@ jobs:
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: Ithishree-Dash
-          games: "galaga,pacman"
+          games: "galaga"
+          hide_month_labels: "false"
 
       - name: Publish SVGs
         uses: crazy-max/ghaction-github-pages@v3.1.0
