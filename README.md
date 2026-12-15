@@ -104,13 +104,26 @@
 </p>
 
 
-<!-- Pacman Contribution Graph -->
+
+<!-- Galaga Contribution Graph -->
+<h2 align="center">🚀 Galaga Contribution Graph</h2>
+
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Ithishree-Dash/Ithishree-Dash/output/pacman-contribution-graph.svg"
-    alt="Pacman Contribution Graph"
-    width="100%"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Ithishree-Dash/Ithishree-Dash/output/galaga-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Ithishree-Dash/Ithishree-Dash/output/galaga-contribution-graph.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/Ithishree-Dash/Ithishree-Dash/output/galaga-contribution-graph.svg"
+      alt="Galaga Contribution Graph"
+      width="100%"
+    />
+  </picture>
 </p>
 
 ---
