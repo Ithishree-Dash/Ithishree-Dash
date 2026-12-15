@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <b>Python Backend Developer | MERN Stack Developer | Java Enthusiast</b>
+  <b>Python Backend Developer | MERN Stack Developer </b>
 </p>
 
 <!-- MIKU VISITOR COUNTER -->
