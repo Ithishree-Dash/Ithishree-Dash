@@ -1,24 +1,31 @@
 
-<!-- Profile README for: Ithishree-Dash -->
+<!-- ========================================= -->
+<!-- GitHub Profile README - Ithishree-Dash -->
+<!-- ========================================= -->
 
-<!-- Matrix Hacker Banner -->
+<!-- CUSTOM SVG BANNER -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2500&pause=800&color=39FF14&background=000000&center=true&vCenter=true&width=900&height=100&lines=%3E+Initializing+Developer+Profile...;%3E+Itishree+Dash;%3E+Python+Backend+Developer;%3E+MERN+Stack+Developer" />
+  <img
+    src="https://raw.githubusercontent.com/Ithishree-Dash/Ithishree-Dash/main/Ithishree-Dash-profile-banner.svg"
+    width="100%"
+    alt="Itishree Dash Banner"
+  />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ABSphreak/readme-jokes/main/assets/wave.gif" width="30" alt="wave hand" />
+  <img src="https://raw.githubusercontent.com/ABSphreak/readme-jokes/main/assets/wave.gif" width="30" alt="Wave" />
 </p>
 
 <p align="center">
   <b>Python Backend Developer | MERN Stack Developer | Java Enthusiast</b>
 </p>
 
-<!-- Visitor Counter -->
+<!-- MIKU VISITOR COUNTER -->
 <p align="center">
-  <b>Visitor Count</b>
-  <br>
-  <img src="https://komarev.com/ghpvc/?username=Ithishree-Dash&label=Profile%20Views&color=39FF14&style=flat" />
+  <img
+    src="https://count.getloli.com/@Itishree_dash?theme=miku&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto"
+    alt="Visitor Counter"
+  />
 </p>
 
 ---
@@ -38,7 +45,7 @@
 
 - 📘 Improving backend development with **Python & FastAPI**
 - 🌐 Strengthening **MERN Stack** development skills
-- 🗄️ Exploring database design and API integration
+- 🗄️ Exploring database design, optimization and API integration
 - ☁️ Learning deployment, Docker and cloud technologies
 - 🎯 Building scalable, responsive and production-ready applications
 - 🚀 Continuously improving problem-solving skills
@@ -68,7 +75,7 @@
 ### 🛠 Tools & Platforms
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode,aws" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,docker,vscode" />
 </p>
 
 ---
@@ -76,17 +83,33 @@
 ## 📊 GitHub Stats & Activity
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Ithishree-Dash&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ithishree-Dash&layout=compact&theme=tokyonight&hide_border=true" />
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api?username=Ithishree-Dash&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Statistics"
+  />
+  <img
+    height="180"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ithishree-Dash&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+  />
 </p>
 
 <p align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=Ithishree-Dash&theme=tokyonight&hide_border=true" />
+  <img
+    height="180"
+    src="https://streak-stats.demolab.com?user=Ithishree-Dash&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
 </p>
 
-<!-- Contribution Snake -->
+<!-- CONTRIBUTION SNAKE -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ithishree-Dash/Ithishree-Dash/main/github-user-contribution.svg" alt="Contribution Snake" />
+  <img
+    src="https://raw.githubusercontent.com/Ithishree-Dash/Ithishree-Dash/main/github-user-contribution.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
 </p>
 
 ---
@@ -106,11 +129,16 @@
   <a href="https://www.linkedin.com/in/itishree-dash-894a242b2">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://github.com/Ithishree-Dash">
     <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://itishree-dash-portfolio.vercel.app/">
-    <img src="https://skillicons.dev/icons?i=vercel" alt="Portfolio" />
+    <img
+      src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-00C9A7?style=for-the-badge&logo=googlechrome&logoColor=white"
+      alt="Portfolio Website"
+    />
   </a>
 </p>
 
