@@ -13,7 +13,6 @@ jobs:
   generate:
     permissions:
       contents: write
-
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
@@ -24,7 +23,7 @@ jobs:
           github_user_name: Ithishree-Dash
           games: "galaga,pacman"
 
-      - name: Publish SVGs to output branch
+      - name: Publish SVGs
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
